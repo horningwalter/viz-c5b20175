@@ -2,12 +2,12 @@
   "name": "Turnover · Visão Geral",
   "organization": "Triggo.ai",
   "description": "Página completa do dashboard Turnover, página 1 (Visão Geral). Renderiza KPIs, linha temporal 24m, ranking de contratos e heatmap família × mês.",
-  "logoUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/shared/logo_guima.png",
+  "logoUrl": "https://raw.githubusercontent.com/horningwalter/viz-c5b20175/main/shared/logo_guima.png",
   "organizationUrl": "https://triggo.ai",
   "supportUrl": "https://triggo.ai",
   "privacyPolicyUrl": "https://triggo.ai/privacy",
   "termsOfServiceUrl": "https://triggo.ai/terms",
-  "packageUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_visao_geral-c23a9da5fe77/",
+  "packageUrl": "https://raw.githubusercontent.com/horningwalter/viz-c5b20175/main/turnover_visao_geral-c23a9da5fe77/",
   "devMode": true,
   "components": [
     {
@@ -15,11 +15,11 @@
       "name": "Turnover · Visão Geral",
       "description": "Pagina 1 do dashboard de Turnover",
       "resource": {
-        "js": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_visao_geral-c23a9da5fe77/index.js",
-        "css": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_visao_geral-c23a9da5fe77/index.css",
-        "config": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_visao_geral-c23a9da5fe77/config.json"
+        "js": "https://raw.githubusercontent.com/horningwalter/viz-c5b20175/main/turnover_visao_geral-c23a9da5fe77/index.js",
+        "css": "https://raw.githubusercontent.com/horningwalter/viz-c5b20175/main/turnover_visao_geral-c23a9da5fe77/index.css",
+        "config": "https://raw.githubusercontent.com/horningwalter/viz-c5b20175/main/turnover_visao_geral-c23a9da5fe77/config.json"
       },
-      "iconUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/shared/logo_guima.png"
+      "iconUrl": "https://raw.githubusercontent.com/horningwalter/viz-c5b20175/main/shared/logo_guima.png"
     }
   ]
 }

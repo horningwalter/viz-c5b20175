@@ -2,12 +2,12 @@
   "name": "Turnover · Drill-down",
   "organization": "Triggo.ai",
   "description": "Página 3 do dashboard de Turnover. Tabela detalhada de colaboradores desligados, estabilidade da equipe no contrato selecionado, linha de entradas/saídas e impacto no SLA (placeholder).",
-  "logoUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/shared/logo_guima.png",
+  "logoUrl": "https://raw.githubusercontent.com/horningwalter/viz-c5b20175/main/shared/logo_guima.png",
   "organizationUrl": "https://triggo.ai",
   "supportUrl": "https://triggo.ai",
   "privacyPolicyUrl": "https://triggo.ai/privacy",
   "termsOfServiceUrl": "https://triggo.ai/terms",
-  "packageUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_drilldown-39e7722c0ce0/",
+  "packageUrl": "https://raw.githubusercontent.com/horningwalter/viz-c5b20175/main/turnover_drilldown-39e7722c0ce0/",
   "devMode": true,
   "components": [
     {
@@ -15,11 +15,11 @@
       "name": "Turnover · Drill-down",
       "description": "Pagina 3 do dashboard de Turnover",
       "resource": {
-        "js": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_drilldown-39e7722c0ce0/index.js",
-        "css": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_drilldown-39e7722c0ce0/index.css",
-        "config": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_drilldown-39e7722c0ce0/config.json"
+        "js": "https://raw.githubusercontent.com/horningwalter/viz-c5b20175/main/turnover_drilldown-39e7722c0ce0/index.js",
+        "css": "https://raw.githubusercontent.com/horningwalter/viz-c5b20175/main/turnover_drilldown-39e7722c0ce0/index.css",
+        "config": "https://raw.githubusercontent.com/horningwalter/viz-c5b20175/main/turnover_drilldown-39e7722c0ce0/config.json"
       },
-      "iconUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/shared/logo_guima.png"
+      "iconUrl": "https://raw.githubusercontent.com/horningwalter/viz-c5b20175/main/shared/logo_guima.png"
     }
   ]
 }
