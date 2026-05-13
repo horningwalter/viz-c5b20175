@@ -1,0 +1,25 @@
+{
+  "name": "Turnover · Modelo de Propensão",
+  "organization": "Triggo.ai",
+  "description": "Página 4 do dashboard de Turnover. Modelo de propensão com histograma, matriz cadastral × risco, matriz local × risco, importância das features e caixa de interpretação.",
+  "logoUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/shared/logo_guima.png",
+  "organizationUrl": "https://triggo.ai",
+  "supportUrl": "https://triggo.ai",
+  "privacyPolicyUrl": "https://triggo.ai/privacy",
+  "termsOfServiceUrl": "https://triggo.ai/terms",
+  "packageUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_ml-f0b77b2ecc80/",
+  "devMode": true,
+  "components": [
+    {
+      "id": "turnoverMl",
+      "name": "Turnover · Modelo de Propensão",
+      "description": "Pagina 4 do dashboard de Turnover (Modelo de Propensao)",
+      "resource": {
+        "js": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_ml-f0b77b2ecc80/index.js",
+        "css": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_ml-f0b77b2ecc80/index.css",
+        "config": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_ml-f0b77b2ecc80/config.json"
+      },
+      "iconUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/shared/logo_guima.png"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "data": [
+    {
+      "id": "turno",
+      "label": "Turnover por turno · trimestre atual vs anterior (VW_TURNOVER_POR_TURNO)",
+      "elements": [
+        { "id": "turno_nome",          "label": "Turno",                          "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "turno_tri_atual",     "label": "Taxa Tri atual (%)",            "type": "METRIC",    "options": { "min": 1, "max": 1 } },
+        { "id": "turno_tri_anterior",  "label": "Taxa Tri anterior (%)",         "type": "METRIC",    "options": { "min": 1, "max": 1 } }
+      ]
+    },
+    {
+      "id": "tempo_casa",
+      "label": "Tempo de casa dos desligados · 2 grupos (VW_DISTRIBUICAO_TEMPO_CASA)",
+      "elements": [
+        { "id": "tc_grupo",    "label": "Grupo (onboarding | pos)",  "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "tc_faixa",    "label": "Faixa dentro do grupo",     "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "tc_qtd",      "label": "Qtd desligados",            "type": "METRIC",    "options": { "min": 1, "max": 1 } },
+        { "id": "tc_pct",      "label": "% no grupo",                "type": "METRIC",    "options": { "min": 0, "max": 1 } }
+      ]
+    },
+    {
+      "id": "saidas_precoces",
+      "label": "Composicao das saidas por tempo de casa (% por mes)",
+      "elements": [
+        { "id": "sp_mes",            "label": "Mes",                              "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "sp_pct_ate_90d",    "label": "% saidas ate 90 dias",            "type": "METRIC",    "options": { "min": 1, "max": 1 } },
+        { "id": "sp_pct_91d_1ano",   "label": "% saidas 91 dias - 1 ano",        "type": "METRIC",    "options": { "min": 1, "max": 1 } },
+        { "id": "sp_pct_mais_1ano",  "label": "% saidas > 1 ano",                "type": "METRIC",    "options": { "min": 1, "max": 1 } }
+      ]
+    },
+    {
+      "id": "tipo_servico",
+      "label": "Turnover por tipo de servico (VW_TURNOVER_POR_TIPO_SERVICO)",
+      "elements": [
+        { "id": "ts_nome",     "label": "Tipo de servico",      "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "ts_taxa",     "label": "Taxa de Turnover (%)", "type": "METRIC",    "options": { "min": 1, "max": 1 } }
+      ]
+    },
+    {
+      "id": "cargos",
+      "label": "Turnover por cargo · mes anterior vs media 6m (VW_TURNOVER_POR_FUNCAO)",
+      "elements": [
+        { "id": "cargo_nome",          "label": "Titulo do cargo",                "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "cargo_mes_anterior",  "label": "Taxa mes anterior (%)",          "type": "METRIC",    "options": { "min": 1, "max": 1 } },
+        { "id": "cargo_media_6m",      "label": "Taxa media ultimos 6 meses (%)", "type": "METRIC",    "options": { "min": 1, "max": 1 } }
+      ]
+    },
+    {
+      "id": "equipes",
+      "label": "Reposicoes por filial (VW_TURNOVER_REPOSICOES_POR_FILIAL)",
+      "elements": [
+        { "id": "eq_filial",            "label": "Filial",                       "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "eq_reposicoes",        "label": "Qtd reposicoes no periodo",    "type": "METRIC",    "options": { "min": 1, "max": 1 } },
+        { "id": "eq_tempo_medio_dias",  "label": "Tempo medio reposicao (dias)", "type": "METRIC",    "options": { "min": 0, "max": 1 } }
+      ]
+    },
+    {
+      "id": "motivos",
+      "label": "Motivos de saida (VW_MOTIVOS_SAIDA)",
+      "elements": [
+        { "id": "mot_causa",     "label": "Causa de demissao",       "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "mot_iniciativa","label": "Iniciativa",              "type": "DIMENSION", "options": { "min": 0, "max": 1 } },
+        { "id": "mot_qtd",       "label": "Qtd saidas",              "type": "METRIC",    "options": { "min": 1, "max": 1 } },
+        { "id": "mot_pct",       "label": "% no mes",                "type": "METRIC",    "options": { "min": 0, "max": 1 } }
+      ]
+    },
+    {
+      "id": "reposicao",
+      "label": "Velocidade de reposicao (VW_TEMPO_REPOSICAO)",
+      "elements": [
+        { "id": "rep_faixa",  "label": "Faixa de dias ate reposicao", "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "rep_qtd",    "label": "Qtd casos",                   "type": "METRIC",    "options": { "min": 1, "max": 1 } },
+        { "id": "rep_mediana","label": "Mediana dias",                "type": "METRIC",    "options": { "min": 0, "max": 1 } }
+      ]
+    }
+  ],
+  "style": [
+    {
+      "id": "secao_titulo",
+      "label": "Titulo do dashboard",
+      "elements": [
+        { "id": "titulo_texto",    "label": "Texto do titulo", "type": "TEXTINPUT", "defaultValue": "Turnover · Diagnóstico" },
+        { "id": "subtitulo_texto", "label": "Subtitulo",       "type": "TEXTINPUT", "defaultValue": "Análise por turno, tempo de casa, cargo e motivos" }
+      ]
+    }
+  ]
+}

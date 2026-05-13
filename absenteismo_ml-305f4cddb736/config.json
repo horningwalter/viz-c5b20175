@@ -1,0 +1,43 @@
+{
+  "data": [
+    {
+      "id": "propensao",
+      "label": "Base escorada (GOLD.ANALYTICS.PROPENSAO_FINAL_ABSENTEISMO · tabela A)",
+      "elements": [
+        { "id": "p_matricula",        "label": "MATRICULA",                  "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "p_probabilidade",    "label": "PROBABILIDADE_ABSENTEISMO", "type": "METRIC",    "options": { "min": 1, "max": 1 } },
+        { "id": "p_risco",            "label": "RISCO_ABSENTEISMO",          "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "p_sexo",             "label": "SEXO",                       "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "p_estado_civil",     "label": "DESC_ESTADO_CIVIL",          "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "p_escolaridade",     "label": "CLASS_ENSINO",               "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "p_centro_custo",     "label": "COD_CENTRO_CUSTO",           "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "p_regiao",           "label": "REGIAO",                     "type": "DIMENSION", "options": { "min": 1, "max": 1 } }
+      ]
+    },
+    {
+      "id": "importancia",
+      "label": "Importancia das features (GOLD.ANALYTICS.IMPORTANCIA_FEATURES_ABSENTEISMO · tabela B)",
+      "elements": [
+        { "id": "i_feature",     "label": "FEATURE",     "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "i_importancia", "label": "IMPORTANCIA", "type": "METRIC",    "options": { "min": 1, "max": 1 } }
+      ]
+    }
+  ],
+  "style": [
+    {
+      "id": "secao_titulo",
+      "label": "Titulo",
+      "elements": [
+        { "id": "titulo_texto",    "label": "Texto do titulo", "type": "TEXTINPUT", "defaultValue": "Absenteísmo · Modelo de Propensão" },
+        { "id": "subtitulo_texto", "label": "Subtitulo",       "type": "TEXTINPUT", "defaultValue": "Propensão de afastamento do colaborador" }
+      ]
+    },
+    {
+      "id": "secao_histograma",
+      "label": "Histograma",
+      "elements": [
+        { "id": "bins", "label": "Numero de bins (5-30)", "type": "TEXTINPUT", "defaultValue": "10" }
+      ]
+    }
+  ]
+}

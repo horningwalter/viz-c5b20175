@@ -1,0 +1,25 @@
+{
+  "name": "Absenteísmo · Visão Geral",
+  "organization": "Triggo.ai",
+  "description": "Página 1 do dashboard Absenteísmo. KPIs gerais (taxa proxy via dias, qtd afastamentos, funcionários afastados, dias médios), linha temporal 24m, ranking de filiais críticas e distribuição por categoria.",
+  "logoUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/shared/logo_guima.png",
+  "organizationUrl": "https://triggo.ai",
+  "supportUrl": "https://triggo.ai",
+  "privacyPolicyUrl": "https://triggo.ai/privacy",
+  "termsOfServiceUrl": "https://triggo.ai/terms",
+  "packageUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/absenteismo_visao_geral-5542ce153af9/",
+  "devMode": true,
+  "components": [
+    {
+      "id": "absenteismoVisaoGeral",
+      "name": "Absenteísmo · Visão Geral",
+      "description": "Pagina 1 do dashboard de Absenteismo",
+      "resource": {
+        "js": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/absenteismo_visao_geral-5542ce153af9/index.js",
+        "css": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/absenteismo_visao_geral-5542ce153af9/index.css",
+        "config": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/absenteismo_visao_geral-5542ce153af9/config.json"
+      },
+      "iconUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/shared/logo_guima.png"
+    }
+  ]
+}

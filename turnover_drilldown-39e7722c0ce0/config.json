@@ -1,0 +1,38 @@
+{
+  "data": [
+    {
+      "id": "desligados",
+      "label": "Colaboradores desligados (FATO_RESCISAO ⨝ DIM_*)",
+      "elements": [
+        { "id": "d_matricula",   "label": "Matricula",        "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "d_nome",        "label": "Nome funcionario", "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "d_filial",      "label": "Filial",           "type": "DIMENSION", "options": { "min": 0, "max": 1 } },
+        { "id": "d_contrato",    "label": "Contrato",         "type": "DIMENSION", "options": { "min": 0, "max": 1 } },
+        { "id": "d_cargo",       "label": "Cargo",            "type": "DIMENSION", "options": { "min": 0, "max": 1 } },
+        { "id": "d_turno",       "label": "Turno",            "type": "DIMENSION", "options": { "min": 0, "max": 1 } },
+        { "id": "d_dt_demissao", "label": "Dt demissao",      "type": "DIMENSION", "options": { "min": 1, "max": 1, "supportedTypes": ["YEAR_MONTH_DAY"] } },
+        { "id": "d_causa",       "label": "Causa demissao",   "type": "DIMENSION", "options": { "min": 0, "max": 1 } },
+        { "id": "d_iniciativa",  "label": "Iniciativa",       "type": "DIMENSION", "options": { "min": 0, "max": 1 } },
+        { "id": "d_tempo_casa",  "label": "Tempo casa (dias)","type": "METRIC",    "options": { "min": 0, "max": 1 } },
+        { "id": "d_situacao",    "label": "Situacao",         "type": "DIMENSION", "options": { "min": 0, "max": 1 } }
+      ]
+    }
+  ],
+  "style": [
+    {
+      "id": "secao_titulo",
+      "label": "Titulo do dashboard",
+      "elements": [
+        { "id": "titulo_texto",    "label": "Texto do titulo", "type": "TEXTINPUT", "defaultValue": "Turnover · Detalhamento" },
+        { "id": "subtitulo_texto", "label": "Subtitulo",       "type": "TEXTINPUT", "defaultValue": "Colaboradores desligados nos últimos 90 dias" }
+      ]
+    },
+    {
+      "id": "secao_tabela",
+      "label": "Tabela detalhada",
+      "elements": [
+        { "id": "tabela_limite",   "label": "Limite de linhas exibidas", "type": "TEXTINPUT", "defaultValue": "500" }
+      ]
+    }
+  ]
+}

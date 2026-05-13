@@ -1,0 +1,52 @@
+{
+  "data": [
+    {
+      "id": "geral",
+      "label": "Absenteismo geral mensal (VW_ABSENTEISMO_GERAL)",
+      "elements": [
+        { "id": "g_mes",          "label": "Mes referencia",       "type": "DIMENSION", "options": { "min": 1, "max": 1, "supportedTypes": ["YEAR_MONTH", "YEAR_MONTH_DAY"] } },
+        { "id": "g_taxa_proxy",   "label": "Taxa proxy dias (%)",  "type": "METRIC",    "options": { "min": 1, "max": 1 } },
+        { "id": "g_qtd",          "label": "Qtd afastamentos",     "type": "METRIC",    "options": { "min": 0, "max": 1 } },
+        { "id": "g_func",         "label": "Funcionarios afast.",  "type": "METRIC",    "options": { "min": 0, "max": 1 } },
+        { "id": "g_pct_func",     "label": "% func. afastados",    "type": "METRIC",    "options": { "min": 0, "max": 1 } },
+        { "id": "g_dias_medio",   "label": "Dias medio afast.",    "type": "METRIC",    "options": { "min": 0, "max": 1 } }
+      ]
+    },
+    {
+      "id": "dia_mes",
+      "label": "Ausencias por dia do mes anterior (VW_ABSENTEISMO_POR_DIA_MES)",
+      "elements": [
+        { "id": "dm_dia",         "label": "Dia do mes (1-31)",    "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "dm_qtd",         "label": "Qtd afastamentos",     "type": "METRIC",    "options": { "min": 1, "max": 1 } }
+      ]
+    },
+    {
+      "id": "filiais_criticas",
+      "label": "Top 10 filiais criticas (VW_ABSENTEISMO_RANKING_CRITICOS)",
+      "elements": [
+        { "id": "fc_filial",      "label": "Filial",               "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "fc_taxa",        "label": "Taxa proxy (%)",       "type": "METRIC",    "options": { "min": 1, "max": 1 } },
+        { "id": "fc_qtd",         "label": "Qtd afastamentos",     "type": "METRIC",    "options": { "min": 0, "max": 1 } }
+      ]
+    },
+    {
+      "id": "categoria",
+      "label": "Distribuicao por categoria (VW_ABSENTEISMO_POR_CATEGORIA)",
+      "elements": [
+        { "id": "cat_nome",       "label": "Categoria afastamento","type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "cat_qtd",        "label": "Qtd afastamentos",     "type": "METRIC",    "options": { "min": 1, "max": 1 } },
+        { "id": "cat_pct",        "label": "% no mes",             "type": "METRIC",    "options": { "min": 0, "max": 1 } }
+      ]
+    }
+  ],
+  "style": [
+    {
+      "id": "secao_titulo",
+      "label": "Titulo",
+      "elements": [
+        { "id": "titulo_texto",    "label": "Texto do titulo", "type": "TEXTINPUT", "defaultValue": "Absenteísmo · Visão Geral" },
+        { "id": "subtitulo_texto", "label": "Subtitulo",       "type": "TEXTINPUT", "defaultValue": "Taxa proxy via dias · últimos 24 meses" }
+      ]
+    }
+  ]
+}

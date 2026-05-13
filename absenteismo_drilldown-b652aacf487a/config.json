@@ -1,0 +1,38 @@
+{
+  "data": [
+    {
+      "id": "afastamentos",
+      "label": "Afastamentos detalhados (FATO_AFASTAMENTO ⨝ DIMs)",
+      "elements": [
+        { "id": "a_matricula",  "label": "Matricula",        "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "a_nome",       "label": "Nome funcionario", "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "a_filial",     "label": "Filial",           "type": "DIMENSION", "options": { "min": 0, "max": 1 } },
+        { "id": "a_cargo",      "label": "Cargo",            "type": "DIMENSION", "options": { "min": 0, "max": 1 } },
+        { "id": "a_dt_inicio",  "label": "Dt afastamento",   "type": "DIMENSION", "options": { "min": 1, "max": 1, "supportedTypes": ["YEAR_MONTH_DAY"] } },
+        { "id": "a_dt_retorno", "label": "Dt retorno",       "type": "DIMENSION", "options": { "min": 0, "max": 1 } },
+        { "id": "a_duracao",    "label": "Duracao (dias)",   "type": "METRIC",    "options": { "min": 1, "max": 1 } },
+        { "id": "a_faixa",      "label": "Faixa duracao",    "type": "DIMENSION", "options": { "min": 0, "max": 1 } },
+        { "id": "a_categoria",  "label": "Categoria",        "type": "DIMENSION", "options": { "min": 0, "max": 1 } },
+        { "id": "a_cid",        "label": "CID",              "type": "DIMENSION", "options": { "min": 0, "max": 1 } },
+        { "id": "a_observacao", "label": "Observacao",       "type": "DIMENSION", "options": { "min": 0, "max": 1 } }
+      ]
+    }
+  ],
+  "style": [
+    {
+      "id": "secao_titulo",
+      "label": "Titulo",
+      "elements": [
+        { "id": "titulo_texto",    "label": "Texto do titulo", "type": "TEXTINPUT", "defaultValue": "Absenteísmo · Detalhamento" },
+        { "id": "subtitulo_texto", "label": "Subtitulo",       "type": "TEXTINPUT", "defaultValue": "Afastamentos registrados nos últimos 90 dias" }
+      ]
+    },
+    {
+      "id": "secao_tabela",
+      "label": "Tabela",
+      "elements": [
+        { "id": "tabela_limite",   "label": "Limite de linhas", "type": "TEXTINPUT", "defaultValue": "300" }
+      ]
+    }
+  ]
+}

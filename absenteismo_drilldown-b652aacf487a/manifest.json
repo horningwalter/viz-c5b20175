@@ -1,0 +1,25 @@
+{
+  "name": "Absenteísmo · Drill-down",
+  "organization": "Triggo.ai",
+  "description": "Página 3 do dashboard Absenteísmo. Tabela detalhada de afastamentos (FATO_AFASTAMENTO ⨝ DIM_FUNCIONARIO, DIM_FILIAL, DIM_TIPO_AFASTAMENTO).",
+  "logoUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/shared/logo_guima.png",
+  "organizationUrl": "https://triggo.ai",
+  "supportUrl": "https://triggo.ai",
+  "privacyPolicyUrl": "https://triggo.ai/privacy",
+  "termsOfServiceUrl": "https://triggo.ai/terms",
+  "packageUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/absenteismo_drilldown-b652aacf487a/",
+  "devMode": true,
+  "components": [
+    {
+      "id": "absenteismoDrilldown",
+      "name": "Absenteísmo · Drill-down",
+      "description": "Pagina 3 do dashboard de Absenteismo",
+      "resource": {
+        "js": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/absenteismo_drilldown-b652aacf487a/index.js",
+        "css": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/absenteismo_drilldown-b652aacf487a/index.css",
+        "config": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/absenteismo_drilldown-b652aacf487a/config.json"
+      },
+      "iconUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/shared/logo_guima.png"
+    }
+  ]
+}

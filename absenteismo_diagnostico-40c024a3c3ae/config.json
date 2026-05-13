@@ -1,0 +1,50 @@
+{
+  "data": [
+    {
+      "id": "dia_semana",
+      "label": "Heatmap dia da semana (VW_ABSENTEISMO_HEATMAP_DIA_SEMANA)",
+      "elements": [
+        { "id": "ds_nome",  "label": "Nome dia da semana", "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "ds_mes",   "label": "Mes referencia",     "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "ds_qtd",   "label": "Qtd afastamentos",   "type": "METRIC",    "options": { "min": 1, "max": 1 } }
+      ]
+    },
+    {
+      "id": "duracao",
+      "label": "Distribuicao de duracao (VW_ABSENTEISMO_DURACAO_DISTRIBUICAO)",
+      "elements": [
+        { "id": "du_faixa", "label": "Faixa de duracao",   "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "du_qtd",   "label": "Qtd afastamentos",   "type": "METRIC",    "options": { "min": 1, "max": 1 } },
+        { "id": "du_pct",   "label": "% no mes",           "type": "METRIC",    "options": { "min": 0, "max": 1 } }
+      ]
+    },
+    {
+      "id": "categoria_mes",
+      "label": "Categoria x Mes (VW_ABSENTEISMO_POR_CATEGORIA)",
+      "elements": [
+        { "id": "cm_categoria", "label": "Categoria afastamento", "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "cm_mes",       "label": "Mes referencia",        "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "cm_qtd",       "label": "Qtd afastamentos",      "type": "METRIC",    "options": { "min": 1, "max": 1 } }
+      ]
+    },
+    {
+      "id": "filial_mes",
+      "label": "Filial x Mes (VW_ABSENTEISMO_POR_FILIAL)",
+      "elements": [
+        { "id": "fm_filial",  "label": "Filial",         "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "fm_mes",     "label": "Mes referencia", "type": "DIMENSION", "options": { "min": 1, "max": 1 } },
+        { "id": "fm_taxa",    "label": "Taxa proxy (%)", "type": "METRIC",    "options": { "min": 1, "max": 1 } }
+      ]
+    }
+  ],
+  "style": [
+    {
+      "id": "secao_titulo",
+      "label": "Titulo",
+      "elements": [
+        { "id": "titulo_texto",    "label": "Texto do titulo", "type": "TEXTINPUT", "defaultValue": "Absenteísmo · Diagnóstico" },
+        { "id": "subtitulo_texto", "label": "Subtitulo",       "type": "TEXTINPUT", "defaultValue": "Padrões temporais, duração e concentração geográfica" }
+      ]
+    }
+  ]
+}

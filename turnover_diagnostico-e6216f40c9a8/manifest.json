@@ -1,0 +1,25 @@
+{
+  "name": "Turnover · Diagnóstico",
+  "organization": "Triggo.ai",
+  "description": "Página 2 do dashboard de Turnover. Diagnóstico por turno, tempo de casa, tipo de serviço, cargo, estabilidade de equipes e motivos de saída.",
+  "logoUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/shared/logo_guima.png",
+  "organizationUrl": "https://triggo.ai",
+  "supportUrl": "https://triggo.ai",
+  "privacyPolicyUrl": "https://triggo.ai/privacy",
+  "termsOfServiceUrl": "https://triggo.ai/terms",
+  "packageUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_diagnostico-e6216f40c9a8/",
+  "devMode": true,
+  "components": [
+    {
+      "id": "turnoverDiagnostico",
+      "name": "Turnover · Diagnóstico",
+      "description": "Pagina 2 do dashboard de Turnover",
+      "resource": {
+        "js": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_diagnostico-e6216f40c9a8/index.js",
+        "css": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_diagnostico-e6216f40c9a8/index.css",
+        "config": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/turnover_diagnostico-e6216f40c9a8/config.json"
+      },
+      "iconUrl": "https://cdn.jsdelivr.net/gh/horningwalter/viz-c5b20175@main/shared/logo_guima.png"
+    }
+  ]
+}

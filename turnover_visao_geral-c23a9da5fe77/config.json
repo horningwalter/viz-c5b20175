@@ -1,0 +1,36 @@
+{
+  "data": [
+    {
+      "id": "geral",
+      "label": "Turnover Geral",
+      "elements": [
+        {
+          "id": "geral_mes_referencia",
+          "label": "Mes de referencia",
+          "type": "DIMENSION",
+          "options": { "min": 1, "max": 1 }
+        },
+        {
+          "id": "geral_taxa",
+          "label": "Taxa de Turnover",
+          "type": "METRIC",
+          "options": { "min": 1, "max": 1 }
+        }
+      ]
+    }
+  ],
+  "style": [
+    {
+      "id": "secao_titulo",
+      "label": "Titulo",
+      "elements": [
+        {
+          "id": "titulo_texto",
+          "label": "Texto",
+          "type": "TEXTINPUT",
+          "defaultValue": "Turnover"
+        }
+      ]
+    }
+  ]
+}
